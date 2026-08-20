@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>WARFRONT | Roblox</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background: #080a08;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            height: 70px;
+            background: #080a08;
+            border-bottom: 1px solid #252a25;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 7%;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            letter-spacing: 3px;
+        }
+
+        .green {
+            color: #a3b83f;
+        }
+
+        nav a {
+            color: #aaa;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #a3b83f;
+        }
+
+        .hero {
+            padding: 80px 8%;
+            text-align: center;
+            background: radial-gradient(circle, #26351b, #080a08 70%);
+        }
+
+        .small {
+            color: #a3b83f;
+            letter-spacing: 4px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            font-size: 90px;
+            margin-bottom: 20px;
+        }
+
+        .description {
+            color: #aaa;
+            font-size: 18px;
+            max-width: 650px;
+            margin: auto;
+            line-height: 1.6;
+        }
+
+        .buttons {
+            margin-top: 30px;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 16px 28px;
+            margin: 5px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .play {
+            background: #a3b83f;
+            color: #080a08;
+        }
+
+        .youtube {
+            border: 1px solid #555;
+            color: white;
+        }
+
+        /* VIDEO */
+
+        .video-section {
+            padding: 80px 8%;
+            text-align: center;
+        }
+
+        .video-section h2 {
+            font-size: 45px;
+            margin-bottom: 30px;
+        }
+
+        .video-container {
+            max-width: 1100px;
+            margin: auto;
+            background: #000;
+            border: 1px solid #333;
+            box-shadow: 0 0 40px rgba(0,0,0,.7);
+        }
+
+        .video-container iframe {
+            width: 100%;
+            height: 620px;
+            display: block;
+            border: none;
+        }
+
+        .video-caption {
+            padding: 18px;
+            text-align: left;
+            background: #101310;
+        }
+
+        .video-caption h3 {
+            color: #a3b83f;
+            margin-bottom: 5px;
+        }
+
+        .video-caption p {
+            color: #888;
+        }
+
+        /* FEATURES */
+
+        .features {
+            padding: 80px 8%;
+            background: #0d110c;
+        }
+
+        .features h2 {
+            font-size: 45px;
+            margin-bottom: 35px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background: #101310;
+            border: 1px solid #252a25;
+            padding: 30px;
+            transition: 0.2s;
+        }
+
+        .card:hover {
+            border-color: #a3b83f;
+            transform: translateY(-3px);
+        }
+
+        .card h3 {
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #999;
+            line-height: 1.6;
+        }
+
+        /* COMMUNITY */
+
+        .community {
+            text-align: center;
+            padding: 100px 8%;
+        }
+
+        .community h2 {
+            font-size: 45px;
+            margin-bottom: 15px;
+        }
+
+        .community p {
+            color: #999;
+            margin-bottom: 25px;
+        }
+
+        footer {
+            padding: 35px 8%;
+            border-top: 1px solid #252a25;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        footer p {
+            color: #666;
+        }
+
+        @media(max-width: 700px) {
+
+            h1 {
+                font-size: 55px;
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+            }
+
+            nav {
+                display: none;
+            }
+
+            footer {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .video-container iframe {
+                height: 300px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        WAR<span class="green">FRONT</span>
+    </div>
+
+    <nav>
+        <a href="#home">HOME</a>
+        <a href="#video">GAMEPLAY</a>
+        <a href="#features">FEATURES</a>
+        <a href="#community">COMMUNITY</a>
+    </nav>
+
+</header>
+
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+    <div class="small">
+        ROBLOX COMBAT EXPERIENCE
+    </div>
+
+    <h1>
+        WAR<span class="green">FRONT</span>
+    </h1>
+
+    <p class="description">
+        Enter the battlefield. Choose your loadout,
+        fight alongside your team and dominate the front line.
+    </p>
+
+    <div class="buttons">
+
+        <a
+            class="button play"
+            href="https://www.roblox.com/games/76042838407397/WarFront"
+            target="_blank">
+            PLAY WARFRONT
+        </a>
+
+        <a
+            class="button youtube"
+            href="https://www.youtube.com/@itsrainingtacosnice"
+            target="_blank">
+            YOUTUBE
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- MAIN VIDEO -->
+
+<section class="video-section" id="video">
+
+    <div class="small">
+        WARFRONT GAMEPLAY
+    </div>
+
+    <h2>WATCH THE BATTLEFIELD</h2>
+
+    <div class="video-container">
+
+        <iframe
+            width="560"
+            height="315"
+            src="https://www.youtube.com/embed/-BTJonvPcfk?si=j30U3BH4fHiMrXne"
+            title="YouTube video player"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+        </iframe>
+
+        <div class="video-caption">
+
+            <h3>WARFRONT GAMEPLAY</h3>
+
+            <p>
+                Watch WarFront gameplay directly from the official website.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FEATURES -->
+
+<section class="features" id="features">
+
+    <div class="small">
+        THE BATTLEFIELD
+    </div>
+
+    <h2>FEATURES</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>COMBAT</h3>
+            <p>
+                Fight intense battles across the WarFront battlefield.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>LOADOUTS</h3>
+            <p>
+                Choose your equipment and prepare for deployment.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>PROGRESSION</h3>
+            <p>
+                Play WarFront and continue progressing through the game.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- COMMUNITY -->
+
+<section class="community" id="community">
+
+    <div class="small">
+        JOIN THE FIGHT
+    </div>
+
+    <h2>READY TO DEPLOY?</h2>
+
+    <p>
+        Play WarFront on Roblox and enter the battlefield.
+    </p>
+
+    <a
+        class="button play"
+        href="https://www.roblox.com/games/76042838407397/WarFront"
+        target="_blank">
+        PLAY WARFRONT
+    </a>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="logo">
+        WAR<span class="green">FRONT</span>
+    </div>
+
+    <p>
+        © 2026 WarFront
+    </p>
+
+</footer>
+
+</body>
+</html>
